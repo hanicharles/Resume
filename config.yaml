@@ -1,0 +1,17 @@
+file_handling:
+  allowed_extensions: [".txt"]
+  max_file_size: 10485760  # 10MB
+  default_encoding: "utf-8"
+  fallback_encodings: ["latin-1", "cp1252"]
+
+eligibility:
+  rejected_threshold: 0
+  not_eligible_max: 2
+  eligible_min: 3
+  eligible_max: 6
+  highly_eligible_min: 7
+
+ui:
+  theme: "soft"
+  allow_multiple_files: False
+  auto_process: False
